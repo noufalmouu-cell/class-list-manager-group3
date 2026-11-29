@@ -23,6 +23,9 @@ def main():
     # print("Number of names:", count_names(names))
     print("Number of names:", count_names(names))
     print("Unique names:", remove_duplicates(names))
-
+    #Written by : yara al saqan (task 2)
+    print("Is Lama in the list?", search_name(names,"Lama"))
+def search_name(names,name):
+    return name in names
 
 main()
